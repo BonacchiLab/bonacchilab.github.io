@@ -105,6 +105,10 @@ Bonsai: An event-based framework for processing and controlling data streams. **
 
 ## Preprints
 
+- Saguy A., Yu H., Rai P., Bougrova K., Hurwitz C. L., Lau P., Rossant C., Faulkner M., Windolf C., Benson J., **Bonacchi N.**, et al. (2026).  
+  An electrophysiological atlas of the mouse brain. **bioRxiv** (preprint).  
+  [10.64898/2026.12.12.773144](https://doi.org/10.64898/2026.12.12.773144)
+
 - Andre A., Mahato S. P., Arora V., Balaji K., Lachi D., Krishna N. H., Xiao J., Zhang Y., Mao X., Ma W., Yu H., International Brain Laboratory, Birman D., **Bonacchi N.**, Chapuis G. A., Catarino J. A., Davatolhagh F., Faulkner M., Freitas-Silva L., Hu F., Huntenburg J. M., Khanal A., Laranjeira I., Lau P., Meijer G. T., Miska N. J., Noel J.-P., Pan-Vazquez A., Raiser G., Rossant C., Socha K. Z., Urai A. E., Wells M. J., West S. J., Winter O., Richards B., Lajoie G., Hurwitz C., Azabou M., Whiteway M. R., Paninski L., Dyer E. L. (2026).  
 BrainWideBench: Benchmarking large-scale pretraining and across-animal transfer in multi-region neural recordings. ***arXiv*** (preprint).  
 [10.48550/arXiv.2609.22064](https://doi.org/10.48550/arXiv.2609.22064)  
